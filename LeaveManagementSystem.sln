@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeaveManagementSystem", "LeaveManagementSystem.csproj", "{DD158FB0-E547-4013-AC61-11BA3D0BD01D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DD158FB0-E547-4013-AC61-11BA3D0BD01D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD158FB0-E547-4013-AC61-11BA3D0BD01D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD158FB0-E547-4013-AC61-11BA3D0BD01D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD158FB0-E547-4013-AC61-11BA3D0BD01D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {440B06C3-E7B4-4CE6-9901-ED7EAE7826D3}
+	EndGlobalSection
+EndGlobal
